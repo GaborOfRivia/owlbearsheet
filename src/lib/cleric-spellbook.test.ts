@@ -395,4 +395,14 @@ describe("Cleric spellbook rules", () => {
     expect(geas.description).toContain("legfeljebb naponta egyszer");
   });
 
+
+  it("documents every Create Undead option at 7th, 8th, and 9th-level slots", () => {
+    const spell = SRD_CONTENT.spells.find((entry) => entry.id === "create-undead")!;
+
+    expect(spell.level).toBe(6);
+    expect(spell.description).toContain("7. szintű varázslathely használatakor legfeljebb 4 Ghoul");
+    expect(spell.description).toContain("8. szintű hely esetén 5 Ghoul, vagy 2 Ghast vagy Wight");
+    expect(spell.description).toContain("9. szintű hely esetén 6 Ghoul, 3 Ghast vagy Wight, illetve 2 Múmia");
+  });
+
 });
