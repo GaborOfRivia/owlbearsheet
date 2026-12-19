@@ -484,7 +484,7 @@ export const WILD_SHAPE_BEASTS_2025: WildShapeForm[] = [
     armorClass: 12, hitPoints: 2, speeds: { walk: 40, climb: 40 }, senses: ["Sötétlátás 60 láb"],
     traits: ["Ugrás: az ugrástávolságát Erő helyett Ügyesség alapján határozza meg."], actions: [],
     attacks: [{ id: "cat-scratch", name: "Karmolás", attackBonus: 4, reach: "5 láb", damage: "1", damageType: "vágó" }],
-    abilityScores: { str: 3, dex: 15, con: 10 }, skillBonuses: { perception: 3, stealth: 4 },
+    abilityScores: { str: 3, dex: 15, con: 10 }, skillBonuses: { perception: 3, stealth: 4 }, savingThrowBonuses: { dex: 4 },
   },
   {
     id: "mm2025-crab", name: "Rák (Crab)", creatureType: "Beast", size: "tiny", challengeRating: "0",

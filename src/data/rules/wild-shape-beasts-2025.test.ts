@@ -36,6 +36,7 @@ describe("additional 2025 Monster Manual Beast forms", () => {
       effect: "Ha a célpont legfeljebb Közepes méretű, és a vaddisznó legalább 20 lábat egyenes vonalban mozgott felé közvetlenül a találat előtt, a célpont további 1d6 szúró sebzést szenved, és elesik.",
     });
     expect(form("mm2025-brown-bear").speeds).toMatchObject({ walk: 40, climb: 30 });
+    expect(form("mm2025-cat").savingThrowBonuses).toMatchObject({ dex: 4 });
   });
 
   it("preserves the stat blocks for batch nine", () => {
